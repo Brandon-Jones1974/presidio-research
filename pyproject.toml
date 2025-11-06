@@ -10,7 +10,7 @@ include = [{ path= "presidio_evaluator/data_generator/raw_data/*"}]
 
 [tool.poetry.dependencies]
 python = "^3.10"
-spacy = { version = "<3.8.4", python = "<3.10" }  #Remove once 3.9 is EOL
+spacy = ">=3.8.7,<3.9.0"
 numpy = "^2.0.0"
 pandas = "^2.1.4"
 tqdm = "^4.60.0"

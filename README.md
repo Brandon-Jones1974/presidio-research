@@ -23,12 +23,12 @@ The easiest way to get started is by reviewing the notebooks.
 
 ### Installation
 
->Note: Presidio evaluator requires Python version 3.9 or higher.
+>Note: Presidio evaluator requires Python version 3.10 or higher (up to 3.13).
 
 #### From PyPI
 
 ``` sh
-conda create --name presidio python=3.12
+conda create --name presidio python=3.13
 conda activate presidio
 pip install presidio-evaluator
 python -m spacy download en_core_web_sm # for tokenization
